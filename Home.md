@@ -1,3 +1,5 @@
 # Welcome to the RepoLeveling wiki!
 
-Here you will find all the information about the mod. The wiki is currently very WIP since I haven't spent any time on documenting anything, but now that I finally released the mod to the public I hope that I can find some time to do it now.
+This is the official source of information about the mod Repo Leveling. Use the sidebar on the right to find information about specific topics. If you still have questions afterwards, check out the [Discussions tab](https://github.com/Einhornyordle/RepoLeveling/discussions), especially the [Q&A category](https://github.com/Einhornyordle/RepoLeveling/discussions/categories/q-a).
+
+A basic overview of the mod is provided [on the main project page](https://github.com/Einhornyordle/RepoLeveling) via the [readme](https://github.com/Einhornyordle/RepoLeveling/blob/main/README.md) and on the [Thunderstore page](https://thunderstore.io/c/repo/p/Einhornyordle/Repo_Leveling/) of the mod. The wiki will instead go into more detail about all the features the mod provides.
