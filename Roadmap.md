@@ -1,13 +1,14 @@
 * [Released] v0.1 - The first public beta release
   * Skill menu with statistics display and basic skills based on shop upgrades
   * Save system storing progression, skill point gains and distribution
-* v0.2 - Configuration options
+* [Released] v0.2 - Configuration options
   * Tweak skill point obtainment speed
-* v0.3 - Host options
+* v0.3 - Skill system rework
+  * New skill menu (needed to gain more space for new skills, API and mod integrations)
+  * More config options in relation to skills
+* v0.4 - Host options
   * Options to limit/disable the mod on clients (prevents abusing the mod for cheating)
   * Host-based progression (Progression is stored on the host and sent to the client, again mainly used to prevent abuse/cheating)
-* v0.4 - Skill system rework
-  * New skill menu (needed to gain more space for new skills, API and mod integrations)
 * v0.5 - Alternative skill gain options
   * For example, Level-milestone skill gains (Gain a skill point once you reach certain levels for the first time)
 * v0.6 - ???
