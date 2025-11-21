@@ -2,8 +2,7 @@
   * Skill menu with statistics display and basic skills based on shop upgrades
   * Save system storing progression, skill point gains and distribution
 * v0.2 - Configuration options
-  * Tweak skill point obtainment speed/requirements
-  * Limit max skill levels (mainly useful for modpack creators)
+  * Tweak skill point obtainment speed
 * v0.3 - Host options
   * Options to limit/disable the mod on clients (prevents abusing the mod for cheating)
   * Host-based progression (Progression is stored on the host and sent to the client, again mainly used to prevent abuse/cheating)
