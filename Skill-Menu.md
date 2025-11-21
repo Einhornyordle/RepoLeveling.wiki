@@ -27,7 +27,7 @@ At the bottom of the statistics part of the Skill Menu are two buttons:
   * Resets your progress back to zero, as if you would have just installed the mod for the first time. **This decision is final and cannot be undone!**
 
 ## Skills
-The skills part is where all the available skills (upgrades) the mod has to offer are listed. This is also where you can spend your obtained skill points. To do so, just click the arrows next to the bar of one of the skills to add/remove a single skill point or click the bar to apply/remove multiple at once.
+The skills part is where all the available skills (upgrades) the mod has to offer are listed. This is also where you can spend your obtained skill points. To do so, just click the arrows next to the bar of one of the skills to add/remove a single skill point or click the bar to apply/remove multiple at once. It also features a "Reset spent skill points" button to quickly set all skills back  to 0. This saves you some time if you spent your points on multiple skills and want to redistribute them.
 
 The skills themselves (currently) represent the player upgrades from the shop, therefore I won't go into detail on how they work and what they do. You can consult the [Repo Wiki](https://repo-2025horror.fandom.com/wiki/Purchased_Items) or your favorite search engine instead.
 
