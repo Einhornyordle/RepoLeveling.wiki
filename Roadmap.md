@@ -3,16 +3,16 @@
   * Save system storing progression, skill point gains and distribution
 * [Released] v0.2 - Configuration options
   * Tweak skill point obtainment speed
-* v0.3 - Skill system rework
+* [Released] v0.3 - Massive rewrite
+  * 0.2 broke together with the monster update of R.E.P.O. therefore I had to do a rewrite of most of the mod.
+* v0.4 - Skill system rework
   * New skill menu (needed to gain more space for new skills, API and mod integrations)
   * More config options in relation to skills
-* v0.4 - Host options
+* v0.5 - Host options
   * Options to limit/disable the mod on clients (prevents abusing the mod for cheating)
   * Host-based progression (Progression is stored on the host and sent to the client, again mainly used to prevent abuse/cheating)
-* v0.5 - Alternative skill gain options
+* v0.6 - Alternative skill gain options
   * For example, Level-milestone skill gains (Gain a skill point once you reach certain levels for the first time)
-* v0.6 - ???
-  * Tbd
 * v0.7 - API
   * Exposing parts of the mod so that other mods can build on top of it
   * Helper methods to easily integrate features of other mods into Repo Leveling
